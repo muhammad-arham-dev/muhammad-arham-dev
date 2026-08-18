@@ -17,7 +17,7 @@ Hi 👋, I'm Muhammad Arham 👋<br>
 ## 🌐 Socials:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/muhammad-arham-b12683331)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=instagram\&logoColor=white)](https://www.instagram.com/arham.buttt)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=instagram\&logoColor=white)](https://www.instagram.com/_arham.buttt_)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail\&logoColor=white)](mailto:muhammadarham2177@gmail.com)
 
 # 💻 Tech Stack:
